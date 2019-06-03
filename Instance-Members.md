@@ -1,6 +1,6 @@
 ## What we will implement
 - createNote()
-- 
+- updateChannel()
 
 ## Already implemented
 - activeNotes()
