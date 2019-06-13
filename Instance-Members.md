@@ -1,17 +1,23 @@
 ## [Related issue](https://github.com/WeAreROLI/mpejs/issues/48)
 
 ## What we will implement
-- noteOn()
-- updateChannel()
-- 
+- instrument.noteOn()
+- - return `note` object
+- instrument.noteOff()
+- instrument.updateChannel()
+- instrument.addEventListener()
+- - See `Events` section below
+- note.modulate
+- note.noteOff
 
 ### Options
 `forceBend`: Handling the case when the `pitchbend` value is out of range.
 
 ### Events
+- 'midimessage'
 - `noteon`
 - `noteoff`
-- `modulation`
+- `modulated`
 
 ## Already implemented
 - activeNotes()
