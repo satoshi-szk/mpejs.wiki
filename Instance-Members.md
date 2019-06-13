@@ -5,6 +5,8 @@
 - - return `note` object
 - instrument.noteOff()
 - instrument.updateChannel()
+- instrument.clearChannel()
+- instrument.clearAll()
 - instrument.addEventListener()
 - - See `Events` section below
 - note.modulate
