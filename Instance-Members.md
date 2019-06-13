@@ -1,6 +1,9 @@
+## [Related issue](https://github.com/WeAreROLI/mpejs/issues/48)
+
 ## What we will implement
-- createNote()
+- noteOn()
 - updateChannel()
+- 
 
 ### Options
 `forceBend`: Handling the case when the `pitchbend` value is out of range.
