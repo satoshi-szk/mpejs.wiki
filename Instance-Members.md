@@ -11,7 +11,7 @@
 - note.noteOff
 
 ### Options
-`forceBend`: Handling the case when the `pitchbend` value is out of range.
+`forceBend`: Handling the case when the `pitchbend` value is out of range. Note will be released and replaced by a new note.
 
 ### Events
 - 'midimessage'
