@@ -2,7 +2,8 @@
 
 ## What we will implement
 - instrument.noteOn()
-- - return `note` object
+- - Return `note` object
+- - Allocate channel dynamically
 - instrument.noteOff()
 - instrument.updateChannel()
 - instrument.clearChannel()
