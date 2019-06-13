@@ -16,7 +16,7 @@
 `forceBend`: Handling the case when the `pitchbend` value is out of range. Note will be released and replaced by a new note.
 
 ### Events
-- 'midimessage'
+- `midimessage`
 - `noteon`
 - `noteoff`
 - `modulated`
@@ -26,3 +26,4 @@
 - clear()
 - processMidiMessage()
 - subscribe
+- - This can be replaced by `addEventListener`
